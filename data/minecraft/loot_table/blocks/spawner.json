@@ -8,33 +8,43 @@
                     "type": "minecraft:item",
                     "name": "minecraft:enchanted_golden_apple",
                     "weight": 1,
-                    "modifier": {
-                        "type": "minecraft:set_components",
-                        "components": {
-                            "minecraft:lore": [
-                                {
-                                    "text": "Soul Heart (Consumable)",
-                                    "color": "#538481",
-                                    "italic": true
+                    "modifier": [
+                        {
+                            "type": "minecraft:set_count",
+                            "count": {
+                                "type": "minecraft:uniform",
+                                "max": 3,
+                                "min": 1
+                            }
+                        },
+                        {
+                            "type": "minecraft:set_components",
+                            "components": {
+                                "minecraft:lore": [
+                                    {
+                                        "text": "Soul Heart (Consumable)",
+                                        "color": "#538481",
+                                        "italic": true
+                                    }
+                                ],
+                                "minecraft:food": {
+                                    "nutrition": 20,
+                                    "saturation": 20,
+                                    "can_always_eat": true
+                                },
+                                "minecraft:consumable": {
+                                    "consume_seconds": 2,
+                                    "animation": "eat",
+                                    "sound": "minecraft:block.amethyst_block.hit",
+                                    "has_consume_particles": true
+                                },
+                                "minecraft:max_stack_size": 64,
+                                "minecraft:custom_data": {
+                                    "spicy_version": "v1"
                                 }
-                            ],
-                            "minecraft:food": {
-                                "nutrition": 20,
-                                "saturation": 20,
-                                "can_always_eat": true
-                            },
-                            "minecraft:consumable": {
-                                "consume_seconds": 2,
-                                "animation": "eat",
-                                "sound": "minecraft:block.amethyst_block.hit",
-                                "has_consume_particles": true
-                            },
-                            "minecraft:max_stack_size": 64,
-                            "minecraft:custom_data": {
-                                "spicy_version": "v1"
                             }
                         }
-                    }
+                    ]
                 }
             ]
         }
