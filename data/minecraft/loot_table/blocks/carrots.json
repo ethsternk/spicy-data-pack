@@ -46,7 +46,7 @@
           }
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "condition": {
@@ -108,7 +108,7 @@
           "name": "minecraft:carrot"
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ],
   "random_sequence": "minecraft:blocks/carrots"
