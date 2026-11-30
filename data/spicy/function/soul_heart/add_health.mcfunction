@@ -1,8 +1,8 @@
 # add heart if under max
-execute if score @s spicy.soul_health matches ..29 run scoreboard players add @s spicy.soul_health 2
+execute if score @s spicy.soul_health matches ..25 run scoreboard players add @s spicy.soul_health 2
 
 # reset to max if over max (shouldn't happen but fix in advance)
-execute if score @s spicy.soul_health matches 31.. run scoreboard players set @s spicy.soul_health 30
+execute if score @s spicy.soul_health matches 27.. run scoreboard players set @s spicy.soul_health 26
 
 # apply score health to actual health
 function spicy:soul_heart/apply_health
