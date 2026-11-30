@@ -65,7 +65,7 @@ There are ~20 new food effects in total, but only open that full list below if y
 <br>
 <img width="497" height="110" alt="potato-baked" src="https://github.com/user-attachments/assets/f96df250-69f8-4dbc-a18d-0e86356968f8" />
 <br>
-<img width="600" height="189" alt="pufferfish" src="https://github.com/user-attachments/assets/55190f7d-8bd6-4050-b488-3e72997d58a8" />
+<img width="593" height="189" alt="pufferfish" src="https://github.com/user-attachments/assets/1fcecfa9-4fb8-430b-a7f3-c0f96a3eca6a" />
 <br>
 <img width="497" height="109" alt="pumpkin-pie" src="https://github.com/user-attachments/assets/c42f3fad-d388-440e-94cb-e79c72af9954" />
 <br>
@@ -94,7 +94,6 @@ Smooth stone is still obtainable from a regular furnace.
 <img width="852" height="284" alt="quartz_from_gravel" src="https://github.com/user-attachments/assets/1982c26a-a8b1-4879-a8a6-7c240527e1e9" />
 
 Glass is still obtainable from a regular furnace.
-
 
 ## Crafting
 ### Gunpowder
@@ -134,6 +133,8 @@ Works with coal or charcoal.
 
 Works with all leaves/saplings.
 
+<img width="799" height="273" alt="glowstone" src="https://github.com/user-attachments/assets/c361edc9-8bc7-4f82-af46-314bd7ed5c9b" />
+
 ## Anvil
 Equipment no longer increases in repair/enchant cost. One set price!
 
@@ -143,9 +144,8 @@ Using Mizi's [Repair Cost Remover](https://modrinth.com/datapack/repair-cost-rem
 <br>
 <img width="997" height="470" alt="2026-08-18_17 01 35" src="https://github.com/user-attachments/assets/02fa9b9f-d985-40f7-9696-8a4d4ff13a61" />
 
-
 ## Stonecutting
-The stonecutter now works on copper, iron, and wood.
+The stonecutter now works on copper, iron, wood, wool, and glass!
 
 Using most stonecutter recipes from Klei_Wright's [Matcha Flavoured](https://modrinth.com/datapack/matcha-flavoured).
 
