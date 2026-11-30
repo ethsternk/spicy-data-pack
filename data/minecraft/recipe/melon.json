@@ -23,6 +23,7 @@
         }
       ],
       "minecraft:consumable": {
+        "sound": "minecraft:entity.generic.eat",
         "consume_seconds": 8,
         "on_consume_effects": [
           {
@@ -44,7 +45,7 @@
         "can_always_eat": true
       },
       "minecraft:custom_data": {
-        "spicy_version": "v1"
+        "spicy_version": "v2"
       }
     }
   }
