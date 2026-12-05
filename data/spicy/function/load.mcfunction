@@ -35,9 +35,10 @@ advancement revoke @a only spicy:sweet_berries_inventory_changed
 scoreboard objectives add spicy.ate_cake minecraft.custom:minecraft.eat_cake_slice
 
 # soul hearts
-gamerule keep_inventory true
 scoreboard objectives add spicy.soul_health dummy
 scoreboard objectives add spicy.keep_inventory dummy
+execute store result score #keep_inventory spicy.keep_inventory run gamerule keep_inventory
+execute if score #keep_inventory spicy.keep_inventory matches 0 run tellraw @a {"text":"Keep Inventory is currently off! You must manually set /gamerule keep_inventory true","color":"red"}
 
 # we good fam
-tellraw @a "spicy data pack loaded"
+tellraw @a "Spicy data pack is loaded!"
