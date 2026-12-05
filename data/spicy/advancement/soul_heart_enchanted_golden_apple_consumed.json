@@ -7,7 +7,7 @@
                     "items": "minecraft:enchanted_golden_apple",
                     "components": {
                         "minecraft:custom_data": {
-                            "spicy_version": "v1"
+                            "spicy_version": "v2"
                         }
                     }
                 }

@@ -24,6 +24,7 @@ advancement revoke @a only spicy:rabbit_stew_inventory_changed
 advancement revoke @a only spicy:soul_heart_nether_star_consumed
 advancement revoke @a only spicy:soul_heart_recovery_compass_consumed
 advancement revoke @a only spicy:soul_heart_enchanted_golden_apple_consumed
+advancement revoke @a only spicy:soul_heart_enchanted_golden_apple_inventory_changed
 advancement revoke @a only spicy:soul_heart_dragon_head_consumed
 advancement revoke @a only spicy:soul_heart_totem_of_undying_consumed
 advancement revoke @a only spicy:soul_heart_heavy_core_consumed
