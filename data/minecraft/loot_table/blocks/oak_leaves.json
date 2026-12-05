@@ -42,7 +42,7 @@
           ]
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "condition": {
@@ -74,8 +74,8 @@
               "type": "minecraft:set_count",
               "count": {
                 "type": "minecraft:uniform",
-                "max": 2.0,
-                "min": 1.0
+                "max": 2,
+                "min": 1
               }
             },
             {
@@ -85,7 +85,7 @@
           "name": "minecraft:stick"
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "condition": {
@@ -132,6 +132,7 @@
                 }
               ],
               "minecraft:consumable": {
+                "sound": "minecraft:entity.generic.eat",
                 "on_consume_effects": [
                   {
                     "type": "minecraft:apply_effects",
@@ -152,7 +153,7 @@
                 "can_always_eat": true
               },
               "minecraft:custom_data": {
-                "spicy_version": "v1"
+                "spicy_version": "v2"
               }
             }
           }

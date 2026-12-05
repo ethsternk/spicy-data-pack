@@ -8,7 +8,7 @@
           "modifier": [
             {
               "type": "minecraft:set_count",
-              "count": 1.0
+              "count": 1
             },
             {
               "type": "minecraft:set_components",
@@ -31,6 +31,7 @@
                   }
                 ],
                 "minecraft:consumable": {
+                  "sound": "minecraft:entity.generic.eat",
                   "on_consume_effects": [
                     {
                       "type": "minecraft:apply_effects",
@@ -64,7 +65,7 @@
                   "can_always_eat": true
                 },
                 "minecraft:custom_data": {
-                  "spicy_version": "v2"
+                  "spicy_version": "v3"
                 }
               }
             }
@@ -72,7 +73,7 @@
           "name": "minecraft:pufferfish"
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     },
     {
       "condition": {
@@ -85,7 +86,7 @@
           "name": "minecraft:bone_meal"
         }
       ],
-      "rolls": 1.0
+      "rolls": 1
     }
   ],
   "random_sequence": "minecraft:entities/pufferfish"
