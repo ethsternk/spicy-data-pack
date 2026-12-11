@@ -1,0 +1,24 @@
+name: Build Data Pack Release
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package Data Pack
+        run: |
+          zip -r "${{ github.event.repository.name }}-${{ github.event.release.tag_name }}.zip" . -x ".git*" ".github*" "README.md" "LICENSE"
+
+      - name: Upload Release Asset
+        uses: softprops/action-gh-release@v2
+        with:
+          files: "${{ github.event.repository.name }}-${{ github.event.release.tag_name }}.zip"

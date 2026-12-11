@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "soul_heart_enchanted_golden_apple_inventory_changed": {
+            "trigger": "minecraft:inventory_changed",
+            "conditions": {
+                "items": [
+                    {
+                        "items": "minecraft:enchanted_golden_apple"
+                    }
+                ]
+            }
+        }
+    },
+    "rewards": {
+        "function": "spicy:check_inventory/soul_heart_enchanted_golden_apple"
+    }
+}
