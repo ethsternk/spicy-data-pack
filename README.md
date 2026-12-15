@@ -94,12 +94,17 @@ A collection of existing items are now considered "soul hearts":
 - Heavy Core
 - Heart of the Sea
 
+<img width="510" height="78" alt="soul-heart-list" src="https://github.com/user-attachments/assets/a8832e32-3800-49e6-a08b-d6cc0d90c4e9" />
+
 They can optionally be consumed now, like food. If you do...
 - Gives you +1 max health
   - Max of 3 soul hearts, so 13 total health
 - Lets you keep your inventory on death ONCE (per soul heart)
 - If you die, the soul heart is lost (so -1 max health)
   - Minimum total health is still 10 hearts
+
+<img width="1688" height="292" alt="soul-hearts-gained" src="https://github.com/user-attachments/assets/9c0c64a4-5806-4571-bc7d-83963f217a7a" />
+<img width="1683" height="334" alt="soul-heart-lost" src="https://github.com/user-attachments/assets/f5523a04-6842-4571-be35-db89709e993f" />
  
 This is accompanied by a few drop changes, such as Mob Spawners now dropping 1-3 Enchanted Golden Apples when broken. The rest is detailed below in the **Drops** section.
 
