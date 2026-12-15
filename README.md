@@ -82,6 +82,27 @@ Potions are also now stackable to 64.
 
 <img width="568" height="111" alt="potions-stackable" src="https://github.com/user-attachments/assets/c91502ed-c70b-4d22-91d6-06acc71b2456" />
 
+## Soul Hearts
+A brand new feature that allows you to semi-permanently increase your maximum health, and retain your items upon death.
+
+A collection of existing items are now considered "soul hearts":
+- Nether Star
+- Recovery Compass
+- Enchanted Golden Apple
+- Dragon Head
+- Totem of Undying
+- Heavy Core
+- Heart of the Sea
+
+They can optionally be consumed now, like food. If you do...
+- Gives you +1 max health
+  - Max of 3 soul hearts, so 13 total health
+- Lets you keep your inventory on death ONCE (per soul heart)
+- If you die, the soul heart is lost (so -1 max health)
+  - Minimum total health is still 10 hearts
+ 
+This is accompanied by a few drop changes, such as Mob Spawners now dropping 1-3 Enchanted Golden Apples when broken. The rest is detailed below in the **Drops** section.
+
 ## Blasting
 An easier way to obtain common building blocks in bulk without defacing a biome.
 
@@ -166,3 +187,9 @@ Small changes to make flint, dirt, feathers, and leather easier to obtain.
 - Zombies drop leather 25% of the time (addition)
   - Looting increases it by 10% per level
 - Chickens lay feathers, like how they do with eggs (addition)
+- Wither Skeletons drop skulls more
+  - Base rate 3.5% -> 10%
+  - Looting bonus 1% -> 3% per level
+- Elder Guardians now drop 1x Heart of the Sea
+- Ender Dragon now drops 1x Dragon Head
+- Mob Spawners now drop 1-3x Enchanted Golden Apple when broken
